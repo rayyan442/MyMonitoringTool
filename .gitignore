@@ -1,0 +1,5 @@
+.DS_Store
+.Rhistory
+*.o
+*.out
+*.exe
